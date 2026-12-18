@@ -46,8 +46,21 @@ font-weight:700;padding:13px;border-radius:12px;margin-top:10px;letter-spacing:.
 .btn:active{background:var(--floresta)}
 .cta{background:var(--floresta);color:var(--linho);border-radius:20px;padding:20px;
 text-align:center;margin-top:26px}
-.cta b{font-family:'Fraunces',serif;font-weight:300;font-size:22px;display:block;margin-bottom:6px}
+.cta b{font-family:'Manrope',sans-serif;font-weight:700;font-size:20px;display:block;margin-bottom:6px}
 .cta a{color:var(--areia);font-weight:600}
+.card.foto{flex-direction:column;align-items:stretch;padding:0;overflow:hidden;gap:0}
+.card.foto .img{position:relative;display:block;aspect-ratio:4/5;background:var(--areia)}
+.card.foto .img img{width:100%;height:100%;object-fit:cover;display:block}
+.card.foto .num{position:absolute;left:12px;top:12px;width:40px;height:40px;border-radius:50%;
+background:var(--floresta);color:var(--linho);font-weight:700;font-size:19px;display:flex;
+align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+.card.foto .info{padding:14px 16px 16px}
+.card.mini .tile{background:var(--areia) center/cover no-repeat}
+.card.mini .tile::after{display:none}
+.det{font-size:14px;opacity:.8;margin-top:2px}
+.secao{font-weight:700;font-size:13px;letter-spacing:1.5px;text-transform:uppercase;
+color:var(--latao);margin:26px 0 12px}
+.nome{font-family:'Manrope',sans-serif !important;font-weight:700 !important}
 footer{margin-top:28px;font-size:12.5px;color:var(--floresta);opacity:.65;text-align:center}
 </style>
 </head>
@@ -65,59 +78,95 @@ footer{margin-top:28px;font-size:12.5px;color:var(--floresta);opacity:.65;text-a
     <div class="aviso">✦ Toque em <b>Ver na Shopee</b> para abrir o produto no app.</div>
 
     <main class="lista">
-      <article class="card">
-        <div class="tile" aria-hidden="true">C</div>
+      <div class="secao">Post: 4 achados pra sua casa</div>
+      <article class="card foto">
+        <a class="img" href="https://s.shopee.com.br/9V3t00GGUZ" target="_blank" rel="noopener nofollow sponsored">
+          <img src="img/prod-1.jpg" alt="Potes de tempero com tampa de bambu" loading="eager"><span class="num">1</span>
+        </a>
         <div class="info">
-          <div class="nome">Cesto de bambu dobrável</div>
-          <div class="preco">R$ 43,99</div>
+          <div class="nome">Potes de tempero com tampa de bambu</div><div class="det">Kit 4 potes · 6,5 cm de largura</div>
+          <a class="btn" href="https://s.shopee.com.br/9V3t00GGUZ" target="_blank" rel="noopener nofollow sponsored">Ver na Shopee</a>
+        </div>
+      </article>
+      <article class="card foto">
+        <a class="img" href="https://s.shopee.com.br/4B2Meiwluv" target="_blank" rel="noopener nofollow sponsored">
+          <img src="img/prod-2.jpg" alt="Escorredor de louça 2 andares" loading="eager"><span class="num">2</span>
+        </a>
+        <div class="info">
+          <div class="nome">Escorredor de louça 2 andares</div><div class="det">Louça seca em pé, bancada sequinha</div>
+          <a class="btn" href="https://s.shopee.com.br/4B2Meiwluv" target="_blank" rel="noopener nofollow sponsored">Ver na Shopee</a>
+        </div>
+      </article>
+      <article class="card foto">
+        <a class="img" href="https://s.shopee.com.br/3LTFfDLC6v" target="_blank" rel="noopener nofollow sponsored">
+          <img src="img/prod-3.jpg" alt="Caixa organizadora de cabos" loading="eager"><span class="num">3</span>
+        </a>
+        <div class="info">
+          <div class="nome">Caixa organizadora de cabos</div><div class="det">Canelada, esconde a régua de tomadas</div>
+          <a class="btn" href="https://s.shopee.com.br/3LTFfDLC6v" target="_blank" rel="noopener nofollow sponsored">Ver na Shopee</a>
+        </div>
+      </article>
+      <article class="card foto">
+        <a class="img" href="https://s.shopee.com.br/1W1VxDUGIY" target="_blank" rel="noopener nofollow sponsored">
+          <img src="img/prod-4.jpg" alt="Cesto de roupa de bambu com tampa" loading="eager"><span class="num">4</span>
+        </a>
+        <div class="info">
+          <div class="nome">Cesto de roupa de bambu com tampa</div><div class="det">40 x 30 x 57 cm, dobrável</div>
           <a class="btn" href="https://s.shopee.com.br/1W1VxDUGIY" target="_blank" rel="noopener nofollow sponsored">Ver na Shopee</a>
         </div>
       </article>
-      <article class="card">
-        <div class="tile" aria-hidden="true">E</div>
+      <div class="secao">Achados anteriores</div>
+      <article class="card foto">
+        <a class="img" href="https://s.shopee.com.br/9fNBAHxWAd" target="_blank" rel="noopener nofollow sponsored">
+          <img src="img/anuncio-1.jpg" alt="Espelhos hexagonais" loading="eager">
+        </a>
         <div class="info">
-          <div class="nome">Espelhos hexagonais</div>
-          <div class="preco">R$ 14,90</div>
+          <div class="nome">Espelhos hexagonais</div><div class="preco">R$ 14,90</div>
           <a class="btn" href="https://s.shopee.com.br/9fNBAHxWAd" target="_blank" rel="noopener nofollow sponsored">Ver na Shopee</a>
         </div>
       </article>
-      <article class="card">
-        <div class="tile" aria-hidden="true">S</div>
+      <article class="card foto">
+        <a class="img" href="https://s.shopee.com.br/AAJRlCvc9k" target="_blank" rel="noopener nofollow sponsored">
+          <img src="img/anuncio-2.jpg" alt="Suporte beija-flor" loading="eager">
+        </a>
         <div class="info">
-          <div class="nome">Suporte beija-flor</div>
-          <div class="preco">R$ 43,92</div>
+          <div class="nome">Suporte beija-flor</div><div class="preco">R$ 43,92</div>
           <a class="btn" href="https://s.shopee.com.br/AAJRlCvc9k" target="_blank" rel="noopener nofollow sponsored">Ver na Shopee</a>
         </div>
       </article>
-      <article class="card">
-        <div class="tile" aria-hidden="true">A</div>
+      <article class="card foto">
+        <a class="img" href="https://s.shopee.com.br/A001YtwFUj" target="_blank" rel="noopener nofollow sponsored">
+          <img src="img/anuncio-3.jpg" alt="Abajur cogumelo" loading="eager">
+        </a>
         <div class="info">
-          <div class="nome">Abajur cogumelo</div>
-          <div class="preco">R$ 84,55</div>
+          <div class="nome">Abajur cogumelo</div><div class="preco">R$ 84,55</div>
           <a class="btn" href="https://s.shopee.com.br/A001YtwFUj" target="_blank" rel="noopener nofollow sponsored">Ver na Shopee</a>
         </div>
       </article>
-      <article class="card">
-        <div class="tile" aria-hidden="true">P</div>
+      <article class="card foto">
+        <a class="img" href="https://s.shopee.com.br/2gDQ50TBmh" target="_blank" rel="noopener nofollow sponsored">
+          <img src="img/anuncio-4.jpg" alt="Placa folhagem artificial" loading="eager">
+        </a>
         <div class="info">
-          <div class="nome">Placa folhagem artificial</div>
-          <div class="preco">R$ 11,99</div>
+          <div class="nome">Placa folhagem artificial</div><div class="preco">R$ 11,99</div>
           <a class="btn" href="https://s.shopee.com.br/2gDQ50TBmh" target="_blank" rel="noopener nofollow sponsored">Ver na Shopee</a>
         </div>
       </article>
-      <article class="card">
-        <div class="tile" aria-hidden="true">E</div>
+      <article class="card foto">
+        <a class="img" href="https://s.shopee.com.br/2VtzshTp7g" target="_blank" rel="noopener nofollow sponsored">
+          <img src="img/anuncio-5.jpg" alt="Espelho organico com led" loading="eager">
+        </a>
         <div class="info">
-          <div class="nome">Espelho organico com led</div>
-          <div class="preco">R$ 69,10</div>
+          <div class="nome">Espelho organico com led</div><div class="preco">R$ 69,10</div>
           <a class="btn" href="https://s.shopee.com.br/2VtzshTp7g" target="_blank" rel="noopener nofollow sponsored">Ver na Shopee</a>
         </div>
       </article>
-      <article class="card">
-        <div class="tile" aria-hidden="true">P</div>
+      <article class="card foto">
+        <a class="img" href="https://s.shopee.com.br/2LaZgOUSSf" target="_blank" rel="noopener nofollow sponsored">
+          <img src="img/anuncio-6.jpg" alt="Papel de parede ripado" loading="eager">
+        </a>
         <div class="info">
-          <div class="nome">Papel de parede ripado</div>
-          <div class="preco">R$ 117,52</div>
+          <div class="nome">Papel de parede ripado</div><div class="preco">R$ 117,52</div>
           <a class="btn" href="https://s.shopee.com.br/2LaZgOUSSf" target="_blank" rel="noopener nofollow sponsored">Ver na Shopee</a>
         </div>
       </article>
@@ -129,7 +178,7 @@ footer{margin-top:28px;font-size:12.5px;color:var(--floresta);opacity:.65;text-a
     </div>
 
     <footer>
-      Atualizado em 14/12/2026.<br>
+      Atualizado em 17/12/2026.<br>
       Preço de referência, pode mudar no app da Shopee.
     </footer>
   </div>
