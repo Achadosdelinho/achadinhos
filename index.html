@@ -61,6 +61,18 @@ align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(0,0,0,.2)}
 .secao{font-weight:700;font-size:13px;letter-spacing:1.5px;text-transform:uppercase;
 color:var(--latao);margin:26px 0 12px}
 .nome{font-family:'Manrope',sans-serif !important;font-weight:700 !important}
+/* 2 colunas (18/12) */
+.lista{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.lista .secao{grid-column:1/-1;margin:18px 0 0}
+.lista .secao:first-child{margin-top:4px}
+.lista .card{flex-direction:column;align-items:stretch;padding:0;gap:0;overflow:hidden;border-radius:16px}
+.lista .card .info{padding:10px 11px 12px}
+.lista .card.mini .tile{width:100%;height:auto;flex:none;aspect-ratio:1;border-radius:0}
+.lista .nome{font-size:14.5px;line-height:1.25}
+.lista .det{font-size:12.5px;line-height:1.3;margin-top:4px}
+.lista .preco{font-size:15px}
+.lista .btn{padding:10px 6px;font-size:13.5px;border-radius:10px;margin-top:8px}
+.lista .card.foto .num{width:30px;height:30px;font-size:15px;left:8px;top:8px}
 footer{margin-top:28px;font-size:12.5px;color:var(--floresta);opacity:.65;text-align:center}
 </style>
 </head>
@@ -78,10 +90,47 @@ footer{margin-top:28px;font-size:12.5px;color:var(--floresta);opacity:.65;text-a
     <div class="aviso">✦ Toque em <b>Ver na Shopee</b> para abrir o produto no app.</div>
 
     <main class="lista">
+      <div class="secao">Post: 4 achados que acabam com a bagunça</div>
+      <article class="card foto">
+        <a class="img" href="https://s.shopee.com.br/2LajrMwDVX" target="_blank" rel="noopener nofollow sponsored">
+          <img src="img/prod-1.jpg" alt="Porta-talheres de bambu extensível" loading="eager"><span class="num">1</span>
+        </a>
+        <div class="info">
+          <div class="nome">Porta-talheres de bambu extensível</div><div class="det">7 divisórias · estica de 25,5 a 39,5 cm</div>
+          <a class="btn" href="https://s.shopee.com.br/2LajrMwDVX" target="_blank" rel="noopener nofollow sponsored">Ver na Shopee</a>
+        </div>
+      </article>
+      <article class="card foto">
+        <a class="img" href="https://s.shopee.com.br/BWFHO4Su8" target="_blank" rel="noopener nofollow sponsored">
+          <img src="img/prod-2.jpg" alt="Porta-sacolas de parede" loading="eager"><span class="num">2</span>
+        </a>
+        <div class="info">
+          <div class="nome">Porta-sacolas de parede</div><div class="det">Cola sem furar · tira a sacola por baixo</div>
+          <a class="btn" href="https://s.shopee.com.br/BWFHO4Su8" target="_blank" rel="noopener nofollow sponsored">Ver na Shopee</a>
+        </div>
+      </article>
+      <article class="card foto">
+        <a class="img" href="https://s.shopee.com.br/1Cp5556F7" target="_blank" rel="noopener nofollow sponsored">
+          <img src="img/prod-3.jpg" alt="Cesta de pão com forro de tecido" loading="eager"><span class="num">3</span>
+        </a>
+        <div class="info">
+          <div class="nome">Cesta de pão com forro de tecido</div><div class="det">Rattan, oval 30 x 21 cm</div>
+          <a class="btn" href="https://s.shopee.com.br/1Cp5556F7" target="_blank" rel="noopener nofollow sponsored">Ver na Shopee</a>
+        </div>
+      </article>
+      <article class="card foto">
+        <a class="img" href="https://s.shopee.com.br/W95g03CEE" target="_blank" rel="noopener nofollow sponsored">
+          <img src="img/prod-4.jpg" alt="Tapete de pedra que seca na hora" loading="eager"><span class="num">4</span>
+        </a>
+        <div class="info">
+          <div class="nome">Tapete de pedra que seca na hora</div><div class="det">Diatomita 60 x 40 cm</div>
+          <a class="btn" href="https://s.shopee.com.br/W95g03CEE" target="_blank" rel="noopener nofollow sponsored">Ver na Shopee</a>
+        </div>
+      </article>
       <div class="secao">Post: 4 achados pra sua casa</div>
       <article class="card foto">
         <a class="img" href="https://s.shopee.com.br/9V3t00GGUZ" target="_blank" rel="noopener nofollow sponsored">
-          <img src="img/prod-1.jpg" alt="Potes de tempero com tampa de bambu" loading="eager"><span class="num">1</span>
+          <img src="img/prod-5.jpg" alt="Potes de tempero com tampa de bambu" loading="eager"><span class="num">1</span>
         </a>
         <div class="info">
           <div class="nome">Potes de tempero com tampa de bambu</div><div class="det">Kit 4 potes · 6,5 cm de largura</div>
@@ -90,7 +139,7 @@ footer{margin-top:28px;font-size:12.5px;color:var(--floresta);opacity:.65;text-a
       </article>
       <article class="card foto">
         <a class="img" href="https://s.shopee.com.br/4B2Meiwluv" target="_blank" rel="noopener nofollow sponsored">
-          <img src="img/prod-2.jpg" alt="Escorredor de louça 2 andares" loading="eager"><span class="num">2</span>
+          <img src="img/prod-6.jpg" alt="Escorredor de louça 2 andares" loading="eager"><span class="num">2</span>
         </a>
         <div class="info">
           <div class="nome">Escorredor de louça 2 andares</div><div class="det">Louça seca em pé, bancada sequinha</div>
@@ -99,7 +148,7 @@ footer{margin-top:28px;font-size:12.5px;color:var(--floresta);opacity:.65;text-a
       </article>
       <article class="card foto">
         <a class="img" href="https://s.shopee.com.br/3LTFfDLC6v" target="_blank" rel="noopener nofollow sponsored">
-          <img src="img/prod-3.jpg" alt="Caixa organizadora de cabos" loading="eager"><span class="num">3</span>
+          <img src="img/prod-7.jpg" alt="Caixa organizadora de cabos" loading="eager"><span class="num">3</span>
         </a>
         <div class="info">
           <div class="nome">Caixa organizadora de cabos</div><div class="det">Canelada, esconde a régua de tomadas</div>
@@ -108,7 +157,7 @@ footer{margin-top:28px;font-size:12.5px;color:var(--floresta);opacity:.65;text-a
       </article>
       <article class="card foto">
         <a class="img" href="https://s.shopee.com.br/1W1VxDUGIY" target="_blank" rel="noopener nofollow sponsored">
-          <img src="img/prod-4.jpg" alt="Cesto de roupa de bambu com tampa" loading="eager"><span class="num">4</span>
+          <img src="img/prod-8.jpg" alt="Cesto de roupa de bambu com tampa" loading="eager"><span class="num">4</span>
         </a>
         <div class="info">
           <div class="nome">Cesto de roupa de bambu com tampa</div><div class="det">40 x 30 x 57 cm, dobrável</div>
@@ -178,7 +227,7 @@ footer{margin-top:28px;font-size:12.5px;color:var(--floresta);opacity:.65;text-a
     </div>
 
     <footer>
-      Atualizado em 17/12/2026.<br>
+      Atualizado em 18/12/2026.<br>
       Preço de referência, pode mudar no app da Shopee.
     </footer>
   </div>
